@@ -1,0 +1,71 @@
+{
+  "ProductPage": {
+    "list_product": "Daftar Produk",
+    "add_product": "Tambah Produk",
+    "not_found": "Produk tidak ditemukan"
+  },
+  "Layout": {
+    "select_language": "Pilih Bahasa"
+  },
+  "Table": {
+    "no": "No",
+    "name": "Nama",
+    "action": "Aksi",
+    "no_products": "Tidak ada produk ditemukan",
+    "no_results": "Tidak ada hasil ditemukan",
+    "loading": "Memuat...",
+    "detail": "Detail",
+    "search_placeholder": "Cari produk..."
+  },
+  "Pagination": {
+    "previous": "Sebelumnya",
+    "next": "Selanjutnya",
+    "rows_per_page": "Baris per halaman"
+  },
+  "CreateProduct": {
+    "header_title": "Tambah Produk Baru",
+    "header_description": "Tambahkan produk baru ke daftar produk.",
+    "title": "Judul",
+    "title_description": "Berikan judul untuk produk.",
+    "title_placeholder": "Judul produk",
+    "description": "Deskripsi",
+    "description_placeholder": "Deskripsikan produkmu...",
+    "price": "Harga",
+    "category": "Kategori",
+    "category_placeholder": "Pilih kategori",
+    "image": "URL Gambar",
+    "image_description": "Berikan URL gambar untuk produk.",
+    "rate": "Rating",
+    "count": "Jumlah",
+    "add_product": "Tambah Produk",
+    "adding_product": "Menambahkan Produk...",
+    "cancel": "Batal",
+    "success_alert": "Produk berhasil ditambahkan",
+    "success_update": "Produk berhasil diperbarui"
+  },
+  "DeleteConfirmation": {
+    "title": "Konfirmasi Penghapusan",
+    "description": "Aksi ini tidak dapat dibatalkan. Apakah Anda yakin ingin menghapus produk ini?",
+    "delete": "Hapus",
+    "cancel": "Batal",
+    "success_alert": "Produk berhasil dihapus"
+  },
+  "Validation": {
+    "title_min": "Judul minimal harus 3 karakter",
+    "price_min": "Harga harus lebih besar dari 0",
+    "description_min": "Deskripsi minimal harus 10 karakter",
+    "category_required": "Kategori wajib diisi",
+    "image_url": "Harus berupa URL yang valid"
+  },
+  "DetailProduct": {
+    "add_to_cart": "Tambahkan ke Keranjang",
+    "buy_now": "Beli Sekarang"
+  },
+  "Global": {
+    "back_to_list": "Kembali ke Daftar"
+  },
+  "Question2": {
+    "title": "Daftar Berry",
+    "description": "Jelajahi dan cari berry dari dunia Pokémon."
+  }
+}

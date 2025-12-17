@@ -1,8 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Equinox Assignment
 
-## Getting Started
+This is a [Next.js](https://nextjs.org) project built to demonstrate modern web development practices, including state management, form handling, data fetching, and internationalization.
 
-First, run the development server:
+## 🚀 Features
+
+The project is structured into two main feature sets:
+
+### 1. Product Management (Question 1)
+A complete CRUD (Create, Read, Update, Delete) application for managing products.
+- **Product List**: View all products with pagination, sorting, and search functionality.
+- **Add/Edit Product**: Comprehensive forms with validation for creating and updating products.
+- **Persistence**: Product data is persisted locally using `zustand` middleware, allowing changes to remain after page reloads.
+- **API Integration**: Fetches initial data from [FakeStoreAPI](https://fakestoreapi.com/).
+
+### 2. Berry Explorer (Question 2)
+A feature to explore data, demonstrating external API integration and data presentation.
+- **Data Fetching**: Retrieves data about berries (likely from PokeAPI).
+- **Presentation**: Displays data in a user-friendly format.
+
+### 🌐 Internationalization (i18n)
+- Built with `next-intl` for seamless multi-language support.
+- Easily switch between supported languages (e.g., English, Indonesian).
+
+## 🛠️ Tech Stack
+
+- **Framework**: [Next.js 16](https://nextjs.org/) (App Router)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/)
+- **State Management**: [Zustand](https://github.com/pmndrs/zustand)
+- **Data Fetching**: [TanStack Query](https://tanstack.com/query/latest) (React Query)
+- **Forms**: [React Hook Form](https://react-hook-form.com/) with [Zod](https://zod.dev/) validation
+- **UI Components**: [Radix UI](https://www.radix-ui.com/) primitives, [Lucide React](https://lucide.dev/) icons, [Sonner](https://sonner.emilkowal.ski/) for toasts.
+- **Utilities**: `use-debounce`, `clsx`, `tailwind-merge`
+
+## 📂 Project Structure
+
+```
+├── app/                # Next.js App Router pages and layouts
+├── components/         # Shared UI components (ui, layout, etc.)
+├── features/           # Feature-specific code (Question 1, Question 2)
+│   ├── question-1/     # Product management logic
+│   └── question-2/     # Berry explorer logic
+├── i18n/               # Internationalization configuration
+├── lib/                # Utility functions (API client, etc.)
+├── messages/           # Translation files (en.json, id.json)
+├── store/              # Global state management (Zustand stores)
+└── public/             # Static assets
+```
+
+## 🏁 Getting Started
+
+First, install the dependencies:
+
+```bash
+npm install
+# or
+yarn install
+# or
+pnpm install
+```
+
+Then, run the development server:
 
 ```bash
 npm run dev
@@ -10,27 +68,13 @@ npm run dev
 yarn dev
 # or
 pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📜 Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `npm run dev`: Starts the development server.
+- `npm run build`: Builds the application for production.
+- `npm run start`: Starts the production server.
+- `npm run lint`: Runs ESLint to check for code quality issues.

@@ -1,0 +1,71 @@
+{
+  "ProductPage": {
+    "list_product": "Product List",
+    "add_product": "Add Product",
+    "not_found": "Product not found"
+  },
+  "Layout": {
+    "select_language": "Select Language"
+  },
+  "Table": {
+    "no": "No",
+    "name": "Name",
+    "action": "Action",
+    "no_products": "No products found",
+    "no_results": "No results found",
+    "loading": "Loading...",
+    "detail": "Detail",
+    "search_placeholder": "Search products..."
+  },
+  "Pagination": {
+    "previous": "Previous",
+    "next": "Next",
+    "rows_per_page": "Rows per page"
+  },
+  "CreateProduct": {
+    "header_title": "Add New Product",
+    "header_description": "Add a new product to the product list.",
+    "title": "Title",
+    "title_description": "Provide a title for the product.",
+    "title_placeholder": "Product title",
+    "description": "Description",
+    "description_placeholder": "Describe your product...",
+    "price": "Price",
+    "category": "Category",
+    "category_placeholder": "Select category",
+    "image": "Image URL",
+    "image_description": "Provide an image URL for the product.",
+    "rate": "Rate",
+    "count": "Count",
+    "add_product": "Add Product",
+    "adding_product": "Adding Product...",
+    "cancel": "Cancel",
+    "success_alert": "Product added successfully",
+    "success_update": "Product updated successfully"
+  },
+  "DeleteConfirmation": {
+    "title": "Are you sure?",
+    "description": "This action cannot be undone. This will permanently delete the product from your list.",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "success_alert": "Product deleted successfully"
+  },
+  "Validation": {
+    "title_min": "Title must be at least 3 characters",
+    "price_min": "Price must be greater than 0",
+    "description_min": "Description must be at least 10 characters",
+    "category_required": "Category is required",
+    "image_url": "Must be a valid URL"
+  },
+  "DetailProduct": {
+    "add_to_cart": "Add to Cart",
+    "buy_now": "Buy Now"
+  },
+  "Global": {
+    "back_to_list": "Back to List"
+  },
+  "Question2": {
+    "title": "Berry List",
+    "description": "Browse and search for berries from the Pokémon universe."
+  }
+}
